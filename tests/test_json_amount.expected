@@ -1,0 +1,6 @@
+consistency: 37 tokens match server parse
+precision: flags verified
+forged: 28 malformed tokens rejected
+limits: scratch cap enforced at 128 bytes
+concurrency: 1000 threads x 4000 validations, counters exact
+PASS

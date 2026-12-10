@@ -28,6 +28,7 @@ test_cases = [
   ['test_float', 'test_float.expected'],
   ['test_int_add', 'test_int_add.expected'],
   ['test_int_get', 'test_int_get.expected'],
+  ['test_json_amount', 'test_json_amount.expected'],
   ['test_locale', 'test_locale.expected'],
   ['test_null', 'test_null.expected'],
   ['test_parse', 'test_parse.expected'],
@@ -66,8 +67,12 @@ message('Test data directory: ' + testdir)
 foreach t : test_cases
   name = t[0]
   expected = t[1]
+  deps = [test_deps]
+  if name == 'test_json_amount'
+    deps += dependency('threads')
+  endif
   exe = executable(name, name + '.c',
-    dependencies: test_deps,
+    dependencies: deps,
     build_by_default: false
   )
 

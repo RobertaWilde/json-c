@@ -23,6 +23,7 @@ extern "C" {
 
 #include "arraylist.h"
 #include "debug.h"
+#include "json_amount.h"
 #include "json_c_version.h"
 #include "json_object.h"
 #include "json_object_iterator.h"

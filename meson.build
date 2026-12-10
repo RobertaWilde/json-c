@@ -260,6 +260,7 @@ endif
 # Source files
 sources = files(
   'arraylist.c', 'debug.c', 'json_c_version.c', 'json_object.c',
+  'json_amount.c',
   'json_object_iterator.c', 'json_tokener.c', 'json_util.c',
   'json_visit.c', 'linkhash.c', 'printbuf.c', 'random_seed.c',
   'strerror_override.c'
@@ -296,6 +297,7 @@ meson.override_dependency('json-c', jsonc_dep)
 # Install headers into json-c/ subdirectory (matches CMake layout)
 installed_headers = [
   'arraylist.h', 'debug.h', 'json_c_version.h', 'json_inttypes.h',
+  'json_amount.h',
   'json_object.h', 'json_object_iterator.h', 'json_tokener.h',
   'json_types.h', 'json_util.h', 'json_visit.h', 'linkhash.h',
   'printbuf.h', json_configure_header, json_header

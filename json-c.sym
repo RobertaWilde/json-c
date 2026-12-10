@@ -191,5 +191,9 @@ JSONC_0.19 {
 } JSONC_0.18;
 
 JSONC_0.20 {
-#  global:
+  global:
+    json_amount_validate;
+    json_amount_status_string;
+    json_amount_stats_snapshot;
+    json_amount_stats_reset;
 } JSONC_0.19;

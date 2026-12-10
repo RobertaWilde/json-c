@@ -26,6 +26,7 @@ set(ALL_TEST_NAMES
     test_float
     test_int_add
     test_int_get
+    test_json_amount
     test_locale
     test_null
     test_object_add_failure
@@ -89,3 +90,6 @@ target_link_libraries(
   )
 
 endforeach(TESTNAME)
+
+find_package(Threads REQUIRED)
+target_link_libraries(test_json_amount PRIVATE Threads::Threads)
