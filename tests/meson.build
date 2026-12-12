@@ -44,6 +44,12 @@ test_cases = [
   ['test_json_patch', 'test_json_patch.expected'],
 ]
 
+# The concurrency regression test needs POSIX threads.
+threads_dep = dependency('threads', required: false)
+if threads_dep.found()
+  test_cases += [['test_tokener_concurrency', 'test_tokener_concurrency.expected']]
+endif
+
 # Copy expected files and test data
 expected_files = []
 foreach t : test_cases
@@ -66,8 +72,12 @@ message('Test data directory: ' + testdir)
 foreach t : test_cases
   name = t[0]
   expected = t[1]
+  extra_deps = []
+  if name == 'test_tokener_concurrency'
+    extra_deps += threads_dep
+  endif
   exe = executable(name, name + '.c',
-    dependencies: test_deps,
+    dependencies: [test_deps] + extra_deps,
     build_by_default: false
   )
 

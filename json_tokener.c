@@ -329,8 +329,61 @@ struct json_object *json_tokener_parse_verbose(const char *str, enum json_tokene
  * Avoids per-call duplocale() overhead and the memory leak seen on AIX
  * where freelocale() does not release all locale category memory.
  * Freed on library unload by json_tokener_locale_fini().
+ *
+ * The first-call initialization is lock-free: every racing thread builds
+ * its own candidate locale and a single compare-and-swap publishes one of
+ * them.  Threads that lose the race discard their candidate, so the shared
+ * pointer is always fully initialized before it is published and concurrent
+ * json_tokener_parse_ex() calls never observe a half-written locale.
  */
+#if defined(_MSC_VER) || defined(__MINGW32__)
+#include <windows.h> /* InterlockedCompareExchangePointer */
+#endif
 static locale_t c_numeric_locale = (locale_t)0;
+
+static locale_t json_tokener_get_c_numeric_locale(void)
+{
+#if defined(HAVE_ATOMIC_BUILTINS)
+	locale_t published = (locale_t)__sync_add_and_fetch(&c_numeric_locale, 0);
+#else
+	locale_t published = c_numeric_locale;
+#endif
+	if (published != (locale_t)0)
+		return published;
+
+	locale_t candidate = newlocale(LC_NUMERIC_MASK, "C", (locale_t)0);
+	if (candidate == (locale_t)0)
+		return (locale_t)0;
+
+#if defined(HAVE_ATOMIC_BUILTINS)
+	locale_t winner =
+	    __sync_val_compare_and_swap(&c_numeric_locale, (locale_t)0, candidate);
+	if (winner != (locale_t)0)
+	{
+		/* Another thread published first; release the unused copy. */
+		freelocale(candidate);
+		return winner;
+	}
+	return candidate;
+#elif defined(_MSC_VER) || defined(__MINGW32__)
+	locale_t winner = (locale_t)InterlockedCompareExchangePointer(
+	    (void *volatile *)&c_numeric_locale, (void *)candidate, (void *)(locale_t)0);
+	if (winner != (locale_t)0)
+	{
+		freelocale(candidate);
+		return winner;
+	}
+	return candidate;
+#else
+	/*
+	 * Without atomics there is no safe way to publish the locale from
+	 * several threads at once, so fall back to a per-call locale that no
+	 * other thread can observe.  This keeps parsing correct and race-free
+	 * at the cost of the one-time reuse optimization.
+	 */
+	return candidate;
+#endif
+}
 #endif /* HAVE_USELOCALE */
 
 struct json_object *json_tokener_parse_ex(struct json_tokener *tok, const char *str, int len)
@@ -368,16 +421,13 @@ struct json_object *json_tokener_parse_ex(struct json_tokener *tok, const char *
 
 #ifdef HAVE_USELOCALE
 	{
-		if (c_numeric_locale == (locale_t)0)
+		locale_t numeric_locale = json_tokener_get_c_numeric_locale();
+		if (numeric_locale == (locale_t)0)
 		{
-			c_numeric_locale = newlocale(LC_NUMERIC_MASK, "C", (locale_t)0);
-			if (c_numeric_locale == (locale_t)0)
-			{
-				tok->err = json_tokener_error_memory;
-				return NULL;
-			}
+			tok->err = json_tokener_error_memory;
+			return NULL;
 		}
-		uselocale(c_numeric_locale);
+		uselocale(numeric_locale);
 	}
 #elif defined(HAVE_SETLOCALE)
 	{

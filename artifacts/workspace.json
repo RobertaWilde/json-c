@@ -1,0 +1,17 @@
+{
+  "root": "/home/dev/feedback/uid82195",
+  "B": "/home/dev/feedback/uid82195",
+  "sha": "a59d31e8a86bfa13882bec207b6f3551f47d736a",
+  "wslDistro": "Ubuntu-26.04",
+  "source": {
+    "owner": "json-c",
+    "repo": "json-c",
+    "sha": "a59d31e8a86bfa13882bec207b6f3551f47d736a"
+  },
+  "fork": {
+    "owner": "RobertaWilde",
+    "repo": "json-c",
+    "cloneUrl": "https://github.com/RobertaWilde/json-c.git"
+  },
+  "at": "2026-12-11T23:04:31.337Z"
+}

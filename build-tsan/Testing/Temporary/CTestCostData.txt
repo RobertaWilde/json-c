@@ -1,0 +1,35 @@
+test_cmake_configure 4 0.0146863
+test_json_parse_cli 4 0.0215014
+test1 4 0.0279254
+test2 4 0.0255977
+test4 4 0.00641888
+testReplaceExisting 4 0.00591942
+test_cast 4 0.00774759
+test_charcase 4 0.00803703
+test_compare 4 0.00792045
+test_deep_copy 4 0.00803018
+test_deep_nesting 4 0.0427146
+test_double_serializer 4 0.00718843
+test_float 4 0.00686586
+test_int_add 4 0.00545828
+test_int_get 4 0.00662768
+test_locale 4 0.00645352
+test_null 4 0.00536492
+test_object_add_failure 4 0.00634159
+test_parse 4 0.00752901
+test_parse_int64 4 0.0065882
+test_printbuf 4 0.00556307
+test_set_serializer 4 0.00688584
+test_set_value 4 0.00715115
+test_self_alias 4 0.00673387
+test_strerror 4 0.00672557
+test_util_file 4 0.00706994
+test_visit 4 0.00682323
+test_object_iterator 4 0.00674146
+test_tokener_oom 0 0
+test_json_pointer 4 0.00739923
+test_safe_json_pointer_set 4 0.00706787
+test_json_patch 4 0.00937031
+test_tokener_concurrency 3 0.155473
+---
+test_tokener_oom

@@ -1,0 +1,567 @@
+Start testing: Dec 12 08:21 CST
+----------------------------------------------------------
+1/33 Testing: test_cmake_configure
+1/33 Test: test_cmake_configure
+Command: "/bin/sh" "/home/dev/feedback/uid82195/tests/test_cmake_configure.test" "/usr/bin/bash"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_cmake_configure" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.10 sec
+----------------------------------------------------------
+Test Passed.
+"test_cmake_configure" end time: Dec 12 08:21 CST
+"test_cmake_configure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/33 Testing: test_json_parse_cli
+2/33 Test: test_json_parse_cli
+Command: "/home/dev/feedback/uid82195/tests/test_json_parse_cli.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_json_parse_cli" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+
+printf '%s' '"tenant=blue;note=CANARY_STACK_WINDOW_2026;status=ok"' > file1.dat
++ printf %s "tenant=blue;note=CANARY_STACK_WINDOW_2026;status=ok"
+(printf '"' ; printf 'A%.0s' $(seq 1 16) ; echo 'e2'  | xxd -r -p) > file2.dat
++ printf "
++ seq 1 16
++ printf A%.0s 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
++ echo e2
++ xxd -r -p
+
+TESTNAME="${0##*/}"
++ TESTNAME=test_json_parse_cli.test
+TESTNAME="${TESTNAME%.test}"
++ TESTNAME=test_json_parse_cli
+( cat file1.dat ; cat file2.dat ) | run_output_test -o "${TESTNAME}" --exit 1 ../apps/json_parse -u -N -n -
++ cat file1.dat
++ run_output_test -o test_json_parse_cli --exit 1 ../apps/json_parse -u -N -n -
++ EXPECTED_EXITVAL=0
++ [ -o = -o ]
++ TEST_OUTPUT=test_json_parse_cli
++ shift 2
++ [ --exit = --exit ]
++ EXPECTED_EXITVAL=1
++ shift 2
++ TEST_COMMAND=../apps/json_parse
++ shift
++ [ -z test_json_parse_cli ]
++ REDIR_OUTPUT=> "test_json_parse_cli.out" 2>&1
++ [ 0 -gt 1 ]
++ [ 0 -eq 1 ]
++ eval "/home/dev/feedback/uid82195/build-final/tests/../apps/json_parse" "$@" > "test_json_parse_cli.out" 2>&1
++ /home/dev/feedback/uid82195/build-final/tests/../apps/json_parse -u -N -n -
++ cat file2.dat
++ exitval=1
++ [ 1 -ne 1 ]
++ [ 0 -eq 1 ]
++ cmp -s /home/dev/feedback/uid82195/tests/test_json_parse_cli.expected test_json_parse_cli.out
++ return
+_err=$?
++ _err=0
+
+printf '{' | "${top_builddir}/../apps/json_parse" -N -n - > /dev/null 2>&1
++ printf {
++ /home/dev/feedback/uid82195/build-final/tests/../apps/json_parse -N -n -
+if test $? -eq 0; then
+	echo "ERROR: json_parse accepted incomplete input" 1>&2
+	_err=1
+fi
++ test 1 -eq 0
+
+printf '123' | "${top_builddir}/../apps/json_parse" -N -n - > /dev/null 2>&1
++ printf 123
++ /home/dev/feedback/uid82195/build-final/tests/../apps/json_parse -N -n -
+if test $? -ne 0; then
+	echo "ERROR: json_parse rejected valid EOF-terminated scalar input" 1>&2
+	_err=1
+fi
++ test 0 -ne 0
+
+"${top_builddir}/../apps/json_parse" -N -n - <&- > /dev/null 2>&1
++ /home/dev/feedback/uid82195/build-final/tests/../apps/json_parse -N -n -
+if test $? -eq 0; then
+	echo "ERROR: json_parse returned success after read failure" 1>&2
+	_err=1
+fi
++ test 1 -eq 0
+
+exit $_err
++ exit 0
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test_json_parse_cli" end time: Dec 12 08:21 CST
+"test_json_parse_cli" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/33 Testing: test1
+3/33 Test: test1
+Command: "/home/dev/feedback/uid82195/tests/test1.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test1" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test1" end time: Dec 12 08:21 CST
+"test1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/33 Testing: test2
+4/33 Test: test2
+Command: "/home/dev/feedback/uid82195/tests/test2.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test2" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test2" end time: Dec 12 08:21 CST
+"test2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/33 Testing: test4
+5/33 Test: test4
+Command: "/home/dev/feedback/uid82195/tests/test4.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test4" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test4" end time: Dec 12 08:21 CST
+"test4" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/33 Testing: testReplaceExisting
+6/33 Test: testReplaceExisting
+Command: "/home/dev/feedback/uid82195/tests/testReplaceExisting.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"testReplaceExisting" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"testReplaceExisting" end time: Dec 12 08:21 CST
+"testReplaceExisting" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/33 Testing: test_cast
+7/33 Test: test_cast
+Command: "/home/dev/feedback/uid82195/tests/test_cast.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_cast" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_cast" end time: Dec 12 08:21 CST
+"test_cast" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/33 Testing: test_charcase
+8/33 Test: test_charcase
+Command: "/home/dev/feedback/uid82195/tests/test_charcase.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_charcase" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_charcase" end time: Dec 12 08:21 CST
+"test_charcase" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/33 Testing: test_compare
+9/33 Test: test_compare
+Command: "/home/dev/feedback/uid82195/tests/test_compare.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_compare" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_compare" end time: Dec 12 08:21 CST
+"test_compare" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/33 Testing: test_deep_copy
+10/33 Test: test_deep_copy
+Command: "/home/dev/feedback/uid82195/tests/test_deep_copy.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_deep_copy" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_deep_copy" end time: Dec 12 08:21 CST
+"test_deep_copy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/33 Testing: test_deep_nesting
+11/33 Test: test_deep_nesting
+Command: "/home/dev/feedback/uid82195/tests/test_deep_nesting.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_deep_nesting" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"test_deep_nesting" end time: Dec 12 08:21 CST
+"test_deep_nesting" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/33 Testing: test_double_serializer
+12/33 Test: test_double_serializer
+Command: "/home/dev/feedback/uid82195/tests/test_double_serializer.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_double_serializer" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test_double_serializer" end time: Dec 12 08:21 CST
+"test_double_serializer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/33 Testing: test_float
+13/33 Test: test_float
+Command: "/home/dev/feedback/uid82195/tests/test_float.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_float" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test_float" end time: Dec 12 08:21 CST
+"test_float" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/33 Testing: test_int_add
+14/33 Test: test_int_add
+Command: "/home/dev/feedback/uid82195/tests/test_int_add.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_int_add" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test_int_add" end time: Dec 12 08:21 CST
+"test_int_add" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/33 Testing: test_int_get
+15/33 Test: test_int_get
+Command: "/home/dev/feedback/uid82195/tests/test_int_get.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_int_get" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_int_get" end time: Dec 12 08:21 CST
+"test_int_get" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/33 Testing: test_locale
+16/33 Test: test_locale
+Command: "/home/dev/feedback/uid82195/tests/test_locale.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_locale" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test_locale" end time: Dec 12 08:21 CST
+"test_locale" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/33 Testing: test_null
+17/33 Test: test_null
+Command: "/home/dev/feedback/uid82195/tests/test_null.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_null" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_null" end time: Dec 12 08:21 CST
+"test_null" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/33 Testing: test_object_add_failure
+18/33 Test: test_object_add_failure
+Command: "/home/dev/feedback/uid82195/tests/test_object_add_failure.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_object_add_failure" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_object_add_failure" end time: Dec 12 08:21 CST
+"test_object_add_failure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/33 Testing: test_parse
+19/33 Test: test_parse
+Command: "/home/dev/feedback/uid82195/tests/test_parse.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_parse" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_parse" end time: Dec 12 08:21 CST
+"test_parse" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/33 Testing: test_parse_int64
+20/33 Test: test_parse_int64
+Command: "/home/dev/feedback/uid82195/tests/test_parse_int64.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_parse_int64" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_parse_int64" end time: Dec 12 08:21 CST
+"test_parse_int64" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/33 Testing: test_printbuf
+21/33 Test: test_printbuf
+Command: "/home/dev/feedback/uid82195/tests/test_printbuf.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_printbuf" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_printbuf" end time: Dec 12 08:21 CST
+"test_printbuf" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/33 Testing: test_set_serializer
+22/33 Test: test_set_serializer
+Command: "/home/dev/feedback/uid82195/tests/test_set_serializer.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_set_serializer" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_set_serializer" end time: Dec 12 08:21 CST
+"test_set_serializer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/33 Testing: test_set_value
+23/33 Test: test_set_value
+Command: "/home/dev/feedback/uid82195/tests/test_set_value.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_set_value" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_set_value" end time: Dec 12 08:21 CST
+"test_set_value" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/33 Testing: test_self_alias
+24/33 Test: test_self_alias
+Command: "/home/dev/feedback/uid82195/tests/test_self_alias.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_self_alias" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_self_alias" end time: Dec 12 08:21 CST
+"test_self_alias" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/33 Testing: test_strerror
+25/33 Test: test_strerror
+Command: "/home/dev/feedback/uid82195/tests/test_strerror.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_strerror" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_strerror" end time: Dec 12 08:21 CST
+"test_strerror" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/33 Testing: test_util_file
+26/33 Test: test_util_file
+Command: "/home/dev/feedback/uid82195/tests/test_util_file.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_util_file" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_util_file" end time: Dec 12 08:21 CST
+"test_util_file" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/33 Testing: test_visit
+27/33 Test: test_visit
+Command: "/home/dev/feedback/uid82195/tests/test_visit.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_visit" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_visit" end time: Dec 12 08:21 CST
+"test_visit" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/33 Testing: test_object_iterator
+28/33 Test: test_object_iterator
+Command: "/home/dev/feedback/uid82195/tests/test_object_iterator.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_object_iterator" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_object_iterator" end time: Dec 12 08:21 CST
+"test_object_iterator" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/33 Testing: test_tokener_oom
+29/33 Test: test_tokener_oom
+Command: "/home/dev/feedback/uid82195/tests/test_tokener_oom.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_tokener_oom" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_tokener_oom" end time: Dec 12 08:21 CST
+"test_tokener_oom" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/33 Testing: test_tokener_concurrency
+30/33 Test: test_tokener_concurrency
+Command: "/home/dev/feedback/uid82195/tests/test_tokener_concurrency.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_tokener_concurrency" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"test_tokener_concurrency" end time: Dec 12 08:21 CST
+"test_tokener_concurrency" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/33 Testing: test_json_pointer
+31/33 Test: test_json_pointer
+Command: "/home/dev/feedback/uid82195/tests/test_json_pointer.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_json_pointer" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"test_json_pointer" end time: Dec 12 08:21 CST
+"test_json_pointer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/33 Testing: test_safe_json_pointer_set
+32/33 Test: test_safe_json_pointer_set
+Command: "/home/dev/feedback/uid82195/tests/test_safe_json_pointer_set.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_safe_json_pointer_set" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test_safe_json_pointer_set" end time: Dec 12 08:21 CST
+"test_safe_json_pointer_set" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/33 Testing: test_json_patch
+33/33 Test: test_json_patch
+Command: "/home/dev/feedback/uid82195/tests/test_json_patch.test"
+Directory: /home/dev/feedback/uid82195/build-final/tests
+"test_json_patch" start time: Dec 12 08:21 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"test_json_patch" end time: Dec 12 08:21 CST
+"test_json_patch" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 12 08:21 CST

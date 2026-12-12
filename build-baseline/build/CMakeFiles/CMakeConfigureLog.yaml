@@ -1,0 +1,3437 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/uname"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/uname"
+      - "/home/dev/.local/bin/uname"
+      - "/usr/local/sbin/uname"
+      - "/usr/local/bin/uname"
+      - "/usr/sbin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:10 (project)"
+    message: |
+      The system is: Linux - 6.18.58.1-microsoft-standard-WSL2 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/gmake"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/gmake"
+      - "/home/dev/.local/bin/gmake"
+      - "/usr/local/sbin/gmake"
+      - "/usr/local/bin/gmake"
+      - "/usr/sbin/gmake"
+    found: "/usr/bin/gmake"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:64 (_cmake_find_compiler)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "C compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "cc"
+      - "gcc"
+      - "cl"
+      - "bcc"
+      - "xlc"
+      - "icx"
+      - "clang"
+    candidate_directories:
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/cc"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/cc"
+      - "/home/dev/.local/bin/cc"
+      - "/usr/local/sbin/cc"
+      - "/usr/local/bin/cc"
+      - "/usr/sbin/cc"
+    found: "/usr/bin/cc"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/share/cmake-4.2/Modules/"
+    found: "/usr/share/cmake-4.2/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:10 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /usr/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/4.2.3/CompilerIdC/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/dlltool"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/dlltool"
+      - "/home/dev/.local/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/bin/dlltool"
+      - "/snap/bin/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/tapi"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/tapi"
+      - "/home/dev/.local/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/bin/tapi"
+      - "/snap/bin/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-15.2"
+      - "gcc-ar-15"
+      - "gcc-ar15"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/usr/bin/gcc-ar-15.2"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/gcc-ar-15.2"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/gcc-ar-15.2"
+      - "/home/dev/.local/bin/gcc-ar-15.2"
+      - "/usr/local/sbin/gcc-ar-15.2"
+      - "/usr/local/bin/gcc-ar-15.2"
+      - "/usr/sbin/gcc-ar-15.2"
+      - "/sbin/gcc-ar-15.2"
+      - "/bin/gcc-ar-15.2"
+      - "/snap/bin/gcc-ar-15.2"
+    found: "/usr/bin/gcc-ar-15"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:10 (project)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-15.2"
+      - "gcc-ranlib-15"
+      - "gcc-ranlib15"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+    searched_directories:
+      - "/usr/bin/gcc-ranlib-15.2"
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/gcc-ranlib-15.2"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/gcc-ranlib-15.2"
+      - "/home/dev/.local/bin/gcc-ranlib-15.2"
+      - "/usr/local/sbin/gcc-ranlib-15.2"
+      - "/usr/local/bin/gcc-ranlib-15.2"
+      - "/usr/sbin/gcc-ranlib-15.2"
+      - "/sbin/gcc-ranlib-15.2"
+      - "/bin/gcc-ranlib-15.2"
+      - "/snap/bin/gcc-ranlib-15.2"
+    found: "/usr/bin/gcc-ranlib-15"
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:10 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-qVx9H2"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-qVx9H2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-qVx9H2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e3868/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e3868.dir/build.make CMakeFiles/cmTC_e3868.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-qVx9H2'
+        Building C object CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-j35TAX/gcc-15-15.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-15-j35TAX/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e3868.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_e3868.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/ccFjA2ZV.s
+        GNU C23 (Ubuntu 15.2.0-16ubuntu1) version 15.2.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 15.2.0, GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-linux-gnu/15/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: edd70396dcc669433a92073f97309866
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e3868.dir/'
+         /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o /tmp/ccFjA2ZV.s
+        GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.46
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_e3868
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e3868.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/cc
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust,cobol,algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-j35TAX/gcc-15-15.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/gcc-15-j35TAX/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e3868' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e3868.'
+         /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccxYq4Yg.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_e3868 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 15.2.0
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccxYq4Yg.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_e3868 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Ubuntu) 2.46
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e3868' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e3868.'
+        /usr/bin/cc  -v -Wl,-v CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o -o cmTC_e3868
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-qVx9H2'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:10 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-linux-gnu/15/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/15/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/15/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/lib/gcc/x86_64-linux-gnu/15/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:10 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-qVx9H2']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e3868/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_e3868.dir/build.make CMakeFiles/cmTC_e3868.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-qVx9H2']
+        ignore line: [Building C object CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-j35TAX/gcc-15-15.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-15-j35TAX/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e3868.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-4.2/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_e3868.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -fzero-init-padding-bits=all -Wbidi-chars=any -o /tmp/ccFjA2ZV.s]
+        ignore line: [GNU C23 (Ubuntu 15.2.0-16ubuntu1) version 15.2.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 15.2.0  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/15/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/15/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: edd70396dcc669433a92073f97309866]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e3868.dir/']
+        ignore line: [ /usr/bin/x86_64-linux-gnu-as -v --64 -o CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o /tmp/ccFjA2ZV.s]
+        ignore line: [GNU assembler version 2.46 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.46]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_e3868]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e3868.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/cc]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Ubuntu 15.2.0-16ubuntu1' --with-bugurl=file:///usr/share/doc/gcc-15/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust cobol algol68 --prefix=/usr --with-gcc-major-version-only --program-suffix=-15 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/gcc-15-j35TAX/gcc-15-15.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/gcc-15-j35TAX/gcc-15-15.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=2]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 15.2.0 (Ubuntu 15.2.0-16ubuntu1) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/15/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/15/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/15/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_e3868' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_e3868.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/15/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccxYq4Yg.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_e3868 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/15/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccxYq4Yg.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-znow] ==> ignore
+          arg [-zrelro] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_e3868] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/15/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [-lgcc] ==> lib [gcc]
+          arg [--push-state] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [--pop-state] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 15.2.0]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/15/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/15/lto-wrapper -plugin-opt=-fresolution=/tmp/ccxYq4Yg.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_e3868 /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/15 -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/15/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_e3868.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'C': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15] ==> [/usr/lib/gcc/x86_64-linux-gnu/15]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/15/../../..] ==> [/usr/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [gcc;gcc_s;c;gcc;gcc_s]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/15;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "/usr/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/usr/share/cmake-4.2/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:10 (project)"
+    message: |
+      Running the C compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Ubuntu) 2.46
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:208 (check_include_file)"
+    checks:
+      - "Looking for fcntl.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-me8yfg"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-me8yfg"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_FCNTL_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-me8yfg'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7af41/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7af41.dir/build.make CMakeFiles/cmTC_7af41.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-me8yfg'
+        Building C object CMakeFiles/cmTC_7af41.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_7af41.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-me8yfg/CheckIncludeFile.c
+        Linking C executable cmTC_7af41
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7af41.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_7af41.dir/CheckIncludeFile.c.o -o cmTC_7af41  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-me8yfg'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:209 (check_include_file)"
+    checks:
+      - "Looking for inttypes.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-L7LJxG"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-L7LJxG"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_INTTYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-L7LJxG'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_538b9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_538b9.dir/build.make CMakeFiles/cmTC_538b9.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-L7LJxG'
+        Building C object CMakeFiles/cmTC_538b9.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_538b9.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-L7LJxG/CheckIncludeFile.c
+        Linking C executable cmTC_538b9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_538b9.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_538b9.dir/CheckIncludeFile.c.o -o cmTC_538b9  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-L7LJxG'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:210 (check_include_file)"
+    checks:
+      - "Looking for stdarg.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-bWYPKS"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-bWYPKS"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDARG_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-bWYPKS'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_418ba/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_418ba.dir/build.make CMakeFiles/cmTC_418ba.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-bWYPKS'
+        Building C object CMakeFiles/cmTC_418ba.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_418ba.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-bWYPKS/CheckIncludeFile.c
+        Linking C executable cmTC_418ba
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_418ba.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_418ba.dir/CheckIncludeFile.c.o -o cmTC_418ba  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-bWYPKS'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:211 (check_include_file)"
+    checks:
+      - "Looking for strings.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-wPRi7p"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-wPRi7p"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRINGS_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-wPRi7p'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_45b24/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_45b24.dir/build.make CMakeFiles/cmTC_45b24.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-wPRi7p'
+        Building C object CMakeFiles/cmTC_45b24.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_45b24.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-wPRi7p/CheckIncludeFile.c
+        Linking C executable cmTC_45b24
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_45b24.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_45b24.dir/CheckIncludeFile.c.o -o cmTC_45b24  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-wPRi7p'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:212 (check_include_file)"
+    checks:
+      - "Looking for string.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-XppVQd"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-XppVQd"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRING_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-XppVQd'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_43900/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_43900.dir/build.make CMakeFiles/cmTC_43900.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-XppVQd'
+        Building C object CMakeFiles/cmTC_43900.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_43900.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-XppVQd/CheckIncludeFile.c
+        Linking C executable cmTC_43900
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_43900.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_43900.dir/CheckIncludeFile.c.o -o cmTC_43900  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-XppVQd'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:213 (check_include_file)"
+    checks:
+      - "Looking for syslog.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-NRUB2O"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-NRUB2O"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYSLOG_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-NRUB2O'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_100ce/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_100ce.dir/build.make CMakeFiles/cmTC_100ce.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-NRUB2O'
+        Building C object CMakeFiles/cmTC_100ce.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_100ce.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-NRUB2O/CheckIncludeFile.c
+        Linking C executable cmTC_100ce
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_100ce.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_100ce.dir/CheckIncludeFile.c.o -o cmTC_100ce  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-NRUB2O'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFiles.cmake:201 (try_compile)"
+      - "CMakeLists.txt:216 (check_include_files)"
+    checks:
+      - "Looking for 4 include files stdlib.h, ..., float.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DmV8Yz"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DmV8Yz"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "STDC_HEADERS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DmV8Yz'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2eb08/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2eb08.dir/build.make CMakeFiles/cmTC_2eb08.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DmV8Yz'
+        Building C object CMakeFiles/cmTC_2eb08.dir/STDC_HEADERS.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_2eb08.dir/STDC_HEADERS.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DmV8Yz/STDC_HEADERS.c
+        Linking C executable cmTC_2eb08
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2eb08.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_2eb08.dir/STDC_HEADERS.c.o -o cmTC_2eb08  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DmV8Yz'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:218 (check_include_file)"
+    checks:
+      - "Looking for unistd.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vgy0OP"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vgy0OP"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_UNISTD_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vgy0OP'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0cb5e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0cb5e.dir/build.make CMakeFiles/cmTC_0cb5e.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vgy0OP'
+        Building C object CMakeFiles/cmTC_0cb5e.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_0cb5e.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vgy0OP/CheckIncludeFile.c
+        Linking C executable cmTC_0cb5e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0cb5e.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_0cb5e.dir/CheckIncludeFile.c.o -o cmTC_0cb5e  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vgy0OP'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:219 (check_include_file)"
+    checks:
+      - "Looking for sys/types.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-2FAicK"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-2FAicK"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_TYPES_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-2FAicK'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6be88/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6be88.dir/build.make CMakeFiles/cmTC_6be88.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-2FAicK'
+        Building C object CMakeFiles/cmTC_6be88.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_6be88.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-2FAicK/CheckIncludeFile.c
+        Linking C executable cmTC_6be88
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6be88.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_6be88.dir/CheckIncludeFile.c.o -o cmTC_6be88  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-2FAicK'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:220 (check_include_file)"
+    checks:
+      - "Looking for sys/resource.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-QfNYMn"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-QfNYMn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_RESOURCE_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-QfNYMn'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4f1d4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4f1d4.dir/build.make CMakeFiles/cmTC_4f1d4.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-QfNYMn'
+        Building C object CMakeFiles/cmTC_4f1d4.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_4f1d4.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-QfNYMn/CheckIncludeFile.c
+        Linking C executable cmTC_4f1d4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4f1d4.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_4f1d4.dir/CheckIncludeFile.c.o -o cmTC_4f1d4  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-QfNYMn'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:222 (check_include_file)"
+    checks:
+      - "Looking for dlfcn.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-VdWmT8"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-VdWmT8"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DLFCN_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-VdWmT8'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4961f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4961f.dir/build.make CMakeFiles/cmTC_4961f.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-VdWmT8'
+        Building C object CMakeFiles/cmTC_4961f.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_4961f.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-VdWmT8/CheckIncludeFile.c
+        Linking C executable cmTC_4961f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4961f.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_4961f.dir/CheckIncludeFile.c.o -o cmTC_4961f  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-VdWmT8'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:223 (check_include_file)"
+    checks:
+      - "Looking for endian.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zdsHav"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zdsHav"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_ENDIAN_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zdsHav'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f9429/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f9429.dir/build.make CMakeFiles/cmTC_f9429.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zdsHav'
+        Building C object CMakeFiles/cmTC_f9429.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_f9429.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zdsHav/CheckIncludeFile.c
+        Linking C executable cmTC_f9429
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f9429.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_f9429.dir/CheckIncludeFile.c.o -o cmTC_f9429  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zdsHav'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:224 (check_include_file)"
+    checks:
+      - "Looking for limits.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-X4n08D"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-X4n08D"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_LIMITS_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-X4n08D'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_935d3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_935d3.dir/build.make CMakeFiles/cmTC_935d3.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-X4n08D'
+        Building C object CMakeFiles/cmTC_935d3.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_935d3.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-X4n08D/CheckIncludeFile.c
+        Linking C executable cmTC_935d3
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_935d3.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_935d3.dir/CheckIncludeFile.c.o -o cmTC_935d3  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-X4n08D'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:225 (check_include_file)"
+    checks:
+      - "Looking for locale.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-1tfh1y"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-1tfh1y"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_LOCALE_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-1tfh1y'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6ad7e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6ad7e.dir/build.make CMakeFiles/cmTC_6ad7e.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-1tfh1y'
+        Building C object CMakeFiles/cmTC_6ad7e.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_6ad7e.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-1tfh1y/CheckIncludeFile.c
+        Linking C executable cmTC_6ad7e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6ad7e.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_6ad7e.dir/CheckIncludeFile.c.o -o cmTC_6ad7e  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-1tfh1y'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:226 (check_include_file)"
+    checks:
+      - "Looking for memory.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-YWxFBN"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-YWxFBN"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_MEMORY_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-YWxFBN'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b14fe/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b14fe.dir/build.make CMakeFiles/cmTC_b14fe.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-YWxFBN'
+        Building C object CMakeFiles/cmTC_b14fe.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_b14fe.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-YWxFBN/CheckIncludeFile.c
+        Linking C executable cmTC_b14fe
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b14fe.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_b14fe.dir/CheckIncludeFile.c.o -o cmTC_b14fe  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-YWxFBN'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:228 (check_include_file)"
+    checks:
+      - "Looking for stdint.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uuHh0j"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uuHh0j"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDINT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uuHh0j'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1d5f1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1d5f1.dir/build.make CMakeFiles/cmTC_1d5f1.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uuHh0j'
+        Building C object CMakeFiles/cmTC_1d5f1.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_1d5f1.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uuHh0j/CheckIncludeFile.c
+        Linking C executable cmTC_1d5f1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1d5f1.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_1d5f1.dir/CheckIncludeFile.c.o -o cmTC_1d5f1  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uuHh0j'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:229 (check_include_file)"
+    checks:
+      - "Looking for stdlib.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-rOvfX4"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-rOvfX4"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDLIB_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-rOvfX4'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5c1db/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5c1db.dir/build.make CMakeFiles/cmTC_5c1db.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-rOvfX4'
+        Building C object CMakeFiles/cmTC_5c1db.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_5c1db.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-rOvfX4/CheckIncludeFile.c
+        Linking C executable cmTC_5c1db
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5c1db.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_5c1db.dir/CheckIncludeFile.c.o -o cmTC_5c1db  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-rOvfX4'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:230 (check_include_file)"
+    checks:
+      - "Looking for sys/cdefs.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-RE8zzB"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-RE8zzB"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_CDEFS_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-RE8zzB'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1dc03/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1dc03.dir/build.make CMakeFiles/cmTC_1dc03.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-RE8zzB'
+        Building C object CMakeFiles/cmTC_1dc03.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_1dc03.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-RE8zzB/CheckIncludeFile.c
+        Linking C executable cmTC_1dc03
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1dc03.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_1dc03.dir/CheckIncludeFile.c.o -o cmTC_1dc03  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-RE8zzB'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:231 (check_include_file)"
+    checks:
+      - "Looking for sys/param.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PQIdq3"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PQIdq3"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_PARAM_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PQIdq3'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b5c24/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b5c24.dir/build.make CMakeFiles/cmTC_b5c24.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PQIdq3'
+        Building C object CMakeFiles/cmTC_b5c24.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_b5c24.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PQIdq3/CheckIncludeFile.c
+        Linking C executable cmTC_b5c24
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b5c24.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_b5c24.dir/CheckIncludeFile.c.o -o cmTC_b5c24  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PQIdq3'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:232 (check_include_file)"
+    checks:
+      - "Looking for sys/random.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xQnN5L"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xQnN5L"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_RANDOM_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xQnN5L'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a51ca/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a51ca.dir/build.make CMakeFiles/cmTC_a51ca.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xQnN5L'
+        Building C object CMakeFiles/cmTC_a51ca.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_a51ca.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xQnN5L/CheckIncludeFile.c
+        Linking C executable cmTC_a51ca
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a51ca.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_a51ca.dir/CheckIncludeFile.c.o -o cmTC_a51ca  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xQnN5L'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:233 (check_include_file)"
+    checks:
+      - "Looking for sys/stat.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ASt1Nq"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ASt1Nq"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SYS_STAT_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ASt1Nq'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_61cc9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_61cc9.dir/build.make CMakeFiles/cmTC_61cc9.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ASt1Nq'
+        Building C object CMakeFiles/cmTC_61cc9.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_61cc9.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ASt1Nq/CheckIncludeFile.c
+        Linking C executable cmTC_61cc9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_61cc9.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_61cc9.dir/CheckIncludeFile.c.o -o cmTC_61cc9  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ASt1Nq'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "CMakeLists.txt:234 (check_include_file)"
+    checks:
+      - "Looking for xlocale.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iRNNXp"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iRNNXp"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_XLOCALE_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iRNNXp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e384e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e384e.dir/build.make CMakeFiles/cmTC_e384e.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iRNNXp'
+        Building C object CMakeFiles/cmTC_e384e.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_e384e.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iRNNXp/CheckIncludeFile.c
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iRNNXp/CheckIncludeFile.c:1:10: fatal error: xlocale.h: No such file or directory
+            1 | #include <xlocale.h>
+              |          ^~~~~~~~~~~
+        compilation terminated.
+        gmake[1]: *** [CMakeFiles/cmTC_e384e.dir/build.make:81: CMakeFiles/cmTC_e384e.dir/CheckIncludeFile.c.o] Error 1
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iRNNXp'
+        gmake: *** [Makefile:134: cmTC_e384e/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:246 (check_symbol_exists)"
+    checks:
+      - "Looking for _isnan"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PWf2V6"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PWf2V6"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DECL__ISNAN"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PWf2V6'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_35bd0/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_35bd0.dir/build.make CMakeFiles/cmTC_35bd0.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PWf2V6'
+        Building C object CMakeFiles/cmTC_35bd0.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_35bd0.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PWf2V6/CheckSymbolExists.c
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PWf2V6/CheckSymbolExists.c: In function ‘main’:
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PWf2V6/CheckSymbolExists.c:8:19: error: ‘_isnan’ undeclared (first use in this function)
+            8 |   return ((int*)(&_isnan))[argc];
+              |                   ^~~~~~
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PWf2V6/CheckSymbolExists.c:8:19: note: each undeclared identifier is reported only once for each function it appears in
+        gmake[1]: *** [CMakeFiles/cmTC_35bd0.dir/build.make:81: CMakeFiles/cmTC_35bd0.dir/CheckSymbolExists.c.o] Error 1
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-PWf2V6'
+        gmake: *** [Makefile:134: cmTC_35bd0/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:247 (check_symbol_exists)"
+    checks:
+      - "Looking for _finite"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-LUAbUm"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-LUAbUm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DECL__FINITE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-LUAbUm'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_74e4b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_74e4b.dir/build.make CMakeFiles/cmTC_74e4b.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-LUAbUm'
+        Building C object CMakeFiles/cmTC_74e4b.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_74e4b.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-LUAbUm/CheckSymbolExists.c
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-LUAbUm/CheckSymbolExists.c: In function ‘main’:
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-LUAbUm/CheckSymbolExists.c:8:19: error: ‘_finite’ undeclared (first use in this function)
+            8 |   return ((int*)(&_finite))[argc];
+              |                   ^~~~~~~
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-LUAbUm/CheckSymbolExists.c:8:19: note: each undeclared identifier is reported only once for each function it appears in
+        gmake[1]: *** [CMakeFiles/cmTC_74e4b.dir/build.make:81: CMakeFiles/cmTC_74e4b.dir/CheckSymbolExists.c.o] Error 1
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-LUAbUm'
+        gmake: *** [Makefile:134: cmTC_74e4b/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:260 (check_symbol_exists)"
+    checks:
+      - "Looking for INFINITY"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-HcM68L"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-HcM68L"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DECL_INFINITY"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-HcM68L'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_afc98/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_afc98.dir/build.make CMakeFiles/cmTC_afc98.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-HcM68L'
+        Building C object CMakeFiles/cmTC_afc98.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_afc98.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-HcM68L/CheckSymbolExists.c
+        Linking C executable cmTC_afc98
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_afc98.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_afc98.dir/CheckSymbolExists.c.o -o cmTC_afc98  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-HcM68L'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:261 (check_symbol_exists)"
+    checks:
+      - "Looking for isinf"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xOm92w"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xOm92w"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DECL_ISINF"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xOm92w'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5cd69/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5cd69.dir/build.make CMakeFiles/cmTC_5cd69.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xOm92w'
+        Building C object CMakeFiles/cmTC_5cd69.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_5cd69.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xOm92w/CheckSymbolExists.c
+        Linking C executable cmTC_5cd69
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5cd69.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_5cd69.dir/CheckSymbolExists.c.o -o cmTC_5cd69  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xOm92w'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:262 (check_symbol_exists)"
+    checks:
+      - "Looking for isnan"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3y5QL4"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3y5QL4"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DECL_ISNAN"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3y5QL4'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_bc60b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_bc60b.dir/build.make CMakeFiles/cmTC_bc60b.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3y5QL4'
+        Building C object CMakeFiles/cmTC_bc60b.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_bc60b.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3y5QL4/CheckSymbolExists.c
+        Linking C executable cmTC_bc60b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bc60b.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_bc60b.dir/CheckSymbolExists.c.o -o cmTC_bc60b  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3y5QL4'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:263 (check_symbol_exists)"
+    checks:
+      - "Looking for nan"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iWf8fS"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iWf8fS"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DECL_NAN"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iWf8fS'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8d67d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8d67d.dir/build.make CMakeFiles/cmTC_8d67d.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iWf8fS'
+        Building C object CMakeFiles/cmTC_8d67d.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_8d67d.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iWf8fS/CheckSymbolExists.c
+        Linking C executable cmTC_8d67d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8d67d.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_8d67d.dir/CheckSymbolExists.c.o -o cmTC_8d67d  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iWf8fS'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:266 (check_symbol_exists)"
+    checks:
+      - "Looking for _doprnt"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-BlIzP2"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-BlIzP2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DOPRNT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-BlIzP2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_045b1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_045b1.dir/build.make CMakeFiles/cmTC_045b1.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-BlIzP2'
+        Building C object CMakeFiles/cmTC_045b1.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_045b1.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-BlIzP2/CheckSymbolExists.c
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-BlIzP2/CheckSymbolExists.c: In function ‘main’:
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-BlIzP2/CheckSymbolExists.c:8:19: error: ‘_doprnt’ undeclared (first use in this function)
+            8 |   return ((int*)(&_doprnt))[argc];
+              |                   ^~~~~~~
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-BlIzP2/CheckSymbolExists.c:8:19: note: each undeclared identifier is reported only once for each function it appears in
+        gmake[1]: *** [CMakeFiles/cmTC_045b1.dir/build.make:81: CMakeFiles/cmTC_045b1.dir/CheckSymbolExists.c.o] Error 1
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-BlIzP2'
+        gmake: *** [Makefile:134: cmTC_045b1/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:268 (check_symbol_exists)"
+    checks:
+      - "Looking for snprintf"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fQZ80k"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fQZ80k"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SNPRINTF"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fQZ80k'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0219f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0219f.dir/build.make CMakeFiles/cmTC_0219f.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fQZ80k'
+        Building C object CMakeFiles/cmTC_0219f.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_0219f.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fQZ80k/CheckSymbolExists.c
+        Linking C executable cmTC_0219f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0219f.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_0219f.dir/CheckSymbolExists.c.o -o cmTC_0219f  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fQZ80k'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:270 (check_symbol_exists)"
+    checks:
+      - "Looking for vasprintf"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hQidHQ"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hQidHQ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_VASPRINTF"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hQidHQ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b245e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b245e.dir/build.make CMakeFiles/cmTC_b245e.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hQidHQ'
+        Building C object CMakeFiles/cmTC_b245e.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_b245e.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hQidHQ/CheckSymbolExists.c
+        Linking C executable cmTC_b245e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b245e.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_b245e.dir/CheckSymbolExists.c.o -o cmTC_b245e  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hQidHQ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:271 (check_symbol_exists)"
+    checks:
+      - "Looking for vsnprintf"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xRGtbB"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xRGtbB"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_VSNPRINTF"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xRGtbB'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0dba0/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0dba0.dir/build.make CMakeFiles/cmTC_0dba0.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xRGtbB'
+        Building C object CMakeFiles/cmTC_0dba0.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_0dba0.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xRGtbB/CheckSymbolExists.c
+        Linking C executable cmTC_0dba0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0dba0.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_0dba0.dir/CheckSymbolExists.c.o -o cmTC_0dba0  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-xRGtbB'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:272 (check_symbol_exists)"
+    checks:
+      - "Looking for vprintf"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-J4zdko"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-J4zdko"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_VPRINTF"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-J4zdko'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ede54/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ede54.dir/build.make CMakeFiles/cmTC_ede54.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-J4zdko'
+        Building C object CMakeFiles/cmTC_ede54.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_ede54.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-J4zdko/CheckSymbolExists.c
+        Linking C executable cmTC_ede54
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ede54.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_ede54.dir/CheckSymbolExists.c.o -o cmTC_ede54  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-J4zdko'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:274 (check_symbol_exists)"
+    checks:
+      - "Looking for arc4random"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-gF5LKi"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-gF5LKi"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_ARC4RANDOM"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-gF5LKi'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_239e6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_239e6.dir/build.make CMakeFiles/cmTC_239e6.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-gF5LKi'
+        Building C object CMakeFiles/cmTC_239e6.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_239e6.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-gF5LKi/CheckSymbolExists.c
+        Linking C executable cmTC_239e6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_239e6.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_239e6.dir/CheckSymbolExists.c.o -o cmTC_239e6  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-gF5LKi'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:289 (check_symbol_exists)"
+    checks:
+      - "Looking for open"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hBvw6M"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hBvw6M"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_OPEN"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hBvw6M'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4fd91/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4fd91.dir/build.make CMakeFiles/cmTC_4fd91.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hBvw6M'
+        Building C object CMakeFiles/cmTC_4fd91.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_4fd91.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hBvw6M/CheckSymbolExists.c
+        Linking C executable cmTC_4fd91
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4fd91.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_4fd91.dir/CheckSymbolExists.c.o -o cmTC_4fd91  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-hBvw6M'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:292 (check_symbol_exists)"
+    checks:
+      - "Looking for realloc"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WVWFDG"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WVWFDG"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_REALLOC"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WVWFDG'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ea206/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ea206.dir/build.make CMakeFiles/cmTC_ea206.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WVWFDG'
+        Building C object CMakeFiles/cmTC_ea206.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_ea206.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WVWFDG/CheckSymbolExists.c
+        Linking C executable cmTC_ea206
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ea206.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_ea206.dir/CheckSymbolExists.c.o -o cmTC_ea206  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WVWFDG'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:295 (check_symbol_exists)"
+    checks:
+      - "Looking for setlocale"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iw3GVm"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iw3GVm"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SETLOCALE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iw3GVm'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_711e4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_711e4.dir/build.make CMakeFiles/cmTC_711e4.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iw3GVm'
+        Building C object CMakeFiles/cmTC_711e4.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_711e4.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iw3GVm/CheckSymbolExists.c
+        Linking C executable cmTC_711e4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_711e4.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_711e4.dir/CheckSymbolExists.c.o -o cmTC_711e4  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iw3GVm'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:296 (check_symbol_exists)"
+    checks:
+      - "Looking for _configthreadlocale"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DDbx95"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DDbx95"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE__CONFIGTHREADLOCALE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DDbx95'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_75296/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_75296.dir/build.make CMakeFiles/cmTC_75296.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DDbx95'
+        Building C object CMakeFiles/cmTC_75296.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_75296.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DDbx95/CheckSymbolExists.c
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DDbx95/CheckSymbolExists.c: In function ‘main’:
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DDbx95/CheckSymbolExists.c:8:19: error: ‘_configthreadlocale’ undeclared (first use in this function)
+            8 |   return ((int*)(&_configthreadlocale))[argc];
+              |                   ^~~~~~~~~~~~~~~~~~~
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DDbx95/CheckSymbolExists.c:8:19: note: each undeclared identifier is reported only once for each function it appears in
+        gmake[1]: *** [CMakeFiles/cmTC_75296.dir/build.make:81: CMakeFiles/cmTC_75296.dir/CheckSymbolExists.c.o] Error 1
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-DDbx95'
+        gmake: *** [Makefile:134: cmTC_75296/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:297 (check_symbol_exists)"
+    checks:
+      - "Looking for uselocale"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3z8EMA"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3z8EMA"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_USELOCALE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3z8EMA'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a9a7d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a9a7d.dir/build.make CMakeFiles/cmTC_a9a7d.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3z8EMA'
+        Building C object CMakeFiles/cmTC_a9a7d.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_a9a7d.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3z8EMA/CheckSymbolExists.c
+        Linking C executable cmTC_a9a7d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a9a7d.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_a9a7d.dir/CheckSymbolExists.c.o -o cmTC_a9a7d  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-3z8EMA'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:300 (check_symbol_exists)"
+    checks:
+      - "Looking for duplocale"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zqD1K7"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zqD1K7"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_DUPLOCALE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zqD1K7'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3e373/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3e373.dir/build.make CMakeFiles/cmTC_3e373.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zqD1K7'
+        Building C object CMakeFiles/cmTC_3e373.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_3e373.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zqD1K7/CheckSymbolExists.c
+        Linking C executable cmTC_3e373
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3e373.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_3e373.dir/CheckSymbolExists.c.o -o cmTC_3e373  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zqD1K7'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:317 (check_symbol_exists)"
+    checks:
+      - "Looking for strcasecmp"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uLvfEU"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uLvfEU"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRCASECMP"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uLvfEU'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d918b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d918b.dir/build.make CMakeFiles/cmTC_d918b.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uLvfEU'
+        Building C object CMakeFiles/cmTC_d918b.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_d918b.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uLvfEU/CheckSymbolExists.c
+        Linking C executable cmTC_d918b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d918b.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_d918b.dir/CheckSymbolExists.c.o -o cmTC_d918b  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-uLvfEU'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:318 (check_symbol_exists)"
+    checks:
+      - "Looking for strncasecmp"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WFeQqp"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WFeQqp"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRNCASECMP"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WFeQqp'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_64f2b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_64f2b.dir/build.make CMakeFiles/cmTC_64f2b.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WFeQqp'
+        Building C object CMakeFiles/cmTC_64f2b.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_64f2b.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WFeQqp/CheckSymbolExists.c
+        Linking C executable cmTC_64f2b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_64f2b.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_64f2b.dir/CheckSymbolExists.c.o -o cmTC_64f2b  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-WFeQqp'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:321 (check_symbol_exists)"
+    checks:
+      - "Looking for strdup"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JfbSq2"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JfbSq2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRDUP"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JfbSq2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f44b2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f44b2.dir/build.make CMakeFiles/cmTC_f44b2.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JfbSq2'
+        Building C object CMakeFiles/cmTC_f44b2.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_f44b2.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JfbSq2/CheckSymbolExists.c
+        Linking C executable cmTC_f44b2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f44b2.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_f44b2.dir/CheckSymbolExists.c.o -o cmTC_f44b2  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JfbSq2'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:322 (check_symbol_exists)"
+    checks:
+      - "Looking for strerror"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JSWXzo"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JSWXzo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRERROR"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JSWXzo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7e3f1/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7e3f1.dir/build.make CMakeFiles/cmTC_7e3f1.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JSWXzo'
+        Building C object CMakeFiles/cmTC_7e3f1.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_7e3f1.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JSWXzo/CheckSymbolExists.c
+        Linking C executable cmTC_7e3f1
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7e3f1.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_7e3f1.dir/CheckSymbolExists.c.o -o cmTC_7e3f1  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-JSWXzo'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:325 (check_symbol_exists)"
+    checks:
+      - "Looking for vsyslog"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vpyidt"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vpyidt"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_VSYSLOG"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vpyidt'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4ad2b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4ad2b.dir/build.make CMakeFiles/cmTC_4ad2b.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vpyidt'
+        Building C object CMakeFiles/cmTC_4ad2b.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_4ad2b.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vpyidt/CheckSymbolExists.c
+        Linking C executable cmTC_4ad2b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4ad2b.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_4ad2b.dir/CheckSymbolExists.c.o -o cmTC_4ad2b  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vpyidt'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:328 (check_symbol_exists)"
+    checks:
+      - "Looking for getrandom"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-TImLyZ"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-TImLyZ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_GETRANDOM"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-TImLyZ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7d017/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_7d017.dir/build.make CMakeFiles/cmTC_7d017.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-TImLyZ'
+        Building C object CMakeFiles/cmTC_7d017.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_7d017.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-TImLyZ/CheckSymbolExists.c
+        Linking C executable cmTC_7d017
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7d017.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_7d017.dir/CheckSymbolExists.c.o -o cmTC_7d017  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-TImLyZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:331 (check_symbol_exists)"
+    checks:
+      - "Looking for getrusage"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ioKTOn"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ioKTOn"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_GETRUSAGE"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ioKTOn'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ef9f2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ef9f2.dir/build.make CMakeFiles/cmTC_ef9f2.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ioKTOn'
+        Building C object CMakeFiles/cmTC_ef9f2.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_ef9f2.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ioKTOn/CheckSymbolExists.c
+        Linking C executable cmTC_ef9f2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ef9f2.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_ef9f2.dir/CheckSymbolExists.c.o -o cmTC_ef9f2  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-ioKTOn'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:332 (check_symbol_exists)"
+    checks:
+      - "Looking for setrlimit"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Bbuks0"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Bbuks0"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SETRLIMIT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Bbuks0'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2ae53/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2ae53.dir/build.make CMakeFiles/cmTC_2ae53.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Bbuks0'
+        Building C object CMakeFiles/cmTC_2ae53.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_2ae53.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Bbuks0/CheckSymbolExists.c
+        Linking C executable cmTC_2ae53
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2ae53.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_2ae53.dir/CheckSymbolExists.c.o -o cmTC_2ae53  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Bbuks0'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:335 (check_symbol_exists)"
+    checks:
+      - "Looking for strtoll"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-z52u8V"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-z52u8V"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRTOLL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-z52u8V'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_22f4f/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_22f4f.dir/build.make CMakeFiles/cmTC_22f4f.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-z52u8V'
+        Building C object CMakeFiles/cmTC_22f4f.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_22f4f.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-z52u8V/CheckSymbolExists.c
+        Linking C executable cmTC_22f4f
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_22f4f.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_22f4f.dir/CheckSymbolExists.c.o -o cmTC_22f4f  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-z52u8V'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:193 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckSymbolExists.cmake:98 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "CMakeLists.txt:336 (check_symbol_exists)"
+    checks:
+      - "Looking for strtoull"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-w637Rs"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-w637Rs"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STRTOULL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-w637Rs'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6c806/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_6c806.dir/build.make CMakeFiles/cmTC_6c806.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-w637Rs'
+        Building C object CMakeFiles/cmTC_6c806.dir/CheckSymbolExists.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_6c806.dir/CheckSymbolExists.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-w637Rs/CheckSymbolExists.c
+        Linking C executable cmTC_6c806
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6c806.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_6c806.dir/CheckSymbolExists.c.o -o cmTC_6c806  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-w637Rs'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckIncludeFile.cmake:174 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:464 (check_include_file)"
+      - "CMakeLists.txt:359 (check_type_size)"
+    checks:
+      - "Looking for stddef.h"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fVTlbU"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fVTlbU"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_STDDEF_H"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fVTlbU'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3f7e7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3f7e7.dir/build.make CMakeFiles/cmTC_3f7e7.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fVTlbU'
+        Building C object CMakeFiles/cmTC_3f7e7.dir/CheckIncludeFile.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_3f7e7.dir/CheckIncludeFile.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fVTlbU/CheckIncludeFile.c
+        Linking C executable cmTC_3f7e7
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3f7e7.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_3f7e7.dir/CheckIncludeFile.c.o -o cmTC_3f7e7  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fVTlbU'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "CMakeLists.txt:359 (check_type_size)"
+    checks:
+      - "Check size of int"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zpm3eo"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zpm3eo"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SIZEOF_INT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zpm3eo'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4091d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4091d.dir/build.make CMakeFiles/cmTC_4091d.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zpm3eo'
+        Building C object CMakeFiles/cmTC_4091d.dir/SIZEOF_INT.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_4091d.dir/SIZEOF_INT.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zpm3eo/SIZEOF_INT.c
+        Linking C executable cmTC_4091d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4091d.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_4091d.dir/SIZEOF_INT.c.o -o cmTC_4091d  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-zpm3eo'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "CMakeLists.txt:360 (check_type_size)"
+    checks:
+      - "Check size of int64_t"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6EwTVI"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6EwTVI"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SIZEOF_INT64_T"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6EwTVI'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_9cc1b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_9cc1b.dir/build.make CMakeFiles/cmTC_9cc1b.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6EwTVI'
+        Building C object CMakeFiles/cmTC_9cc1b.dir/SIZEOF_INT64_T.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_9cc1b.dir/SIZEOF_INT64_T.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6EwTVI/SIZEOF_INT64_T.c
+        Linking C executable cmTC_9cc1b
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_9cc1b.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_9cc1b.dir/SIZEOF_INT64_T.c.o -o cmTC_9cc1b  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6EwTVI'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "CMakeLists.txt:361 (check_type_size)"
+    checks:
+      - "Check size of long"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vSjiTV"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vSjiTV"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SIZEOF_LONG"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vSjiTV'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d07b3/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d07b3.dir/build.make CMakeFiles/cmTC_d07b3.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vSjiTV'
+        Building C object CMakeFiles/cmTC_d07b3.dir/SIZEOF_LONG.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_d07b3.dir/SIZEOF_LONG.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vSjiTV/SIZEOF_LONG.c
+        Linking C executable cmTC_d07b3
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d07b3.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_d07b3.dir/SIZEOF_LONG.c.o -o cmTC_d07b3  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-vSjiTV'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "CMakeLists.txt:362 (check_type_size)"
+    checks:
+      - "Check size of long long"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Q5QRPV"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Q5QRPV"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SIZEOF_LONG_LONG"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Q5QRPV'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ae00a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ae00a.dir/build.make CMakeFiles/cmTC_ae00a.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Q5QRPV'
+        Building C object CMakeFiles/cmTC_ae00a.dir/SIZEOF_LONG_LONG.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_ae00a.dir/SIZEOF_LONG_LONG.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Q5QRPV/SIZEOF_LONG_LONG.c
+        Linking C executable cmTC_ae00a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ae00a.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_ae00a.dir/SIZEOF_LONG_LONG.c.o -o cmTC_ae00a  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Q5QRPV'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "CMakeLists.txt:363 (check_type_size)"
+    checks:
+      - "Check size of size_t"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-oiij55"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-oiij55"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SIZEOF_SIZE_T"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-oiij55'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_88324/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_88324.dir/build.make CMakeFiles/cmTC_88324.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-oiij55'
+        Building C object CMakeFiles/cmTC_88324.dir/SIZEOF_SIZE_T.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_88324.dir/SIZEOF_SIZE_T.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-oiij55/SIZEOF_SIZE_T.c
+        Linking C executable cmTC_88324
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_88324.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_88324.dir/SIZEOF_SIZE_T.c.o -o cmTC_88324  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-oiij55'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:348 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckTypeSize.cmake:481 (__check_type_size_impl)"
+      - "CMakeLists.txt:368 (check_type_size)"
+    checks:
+      - "Check size of ssize_t"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6C5I0U"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6C5I0U"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_SIZEOF_SSIZE_T"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6C5I0U'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0151a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0151a.dir/build.make CMakeFiles/cmTC_0151a.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6C5I0U'
+        Building C object CMakeFiles/cmTC_0151a.dir/SIZEOF_SSIZE_T.c.o
+        /usr/bin/cc -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_0151a.dir/SIZEOF_SSIZE_T.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6C5I0U/SIZEOF_SSIZE_T.c
+        Linking C executable cmTC_0151a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0151a.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_0151a.dir/SIZEOF_SSIZE_T.c.o -o cmTC_0151a  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-6C5I0U'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:371 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAS_GNU_WARNING_LONG"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAS_GNU_WARNING_LONG"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8687b/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8687b.dir/build.make CMakeFiles/cmTC_8687b.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x'
+        Building C object CMakeFiles/cmTC_8687b.dir/src.c.o
+        /usr/bin/cc -DHAS_GNU_WARNING_LONG -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_8687b.dir/src.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x/src.c
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x/src.c:3:9: warning: missing terminating " character
+            3 | __asm__(".section .gnu.json_object_get
+              |         ^
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x/src.c:3:9: error: missing terminating " character
+            3 | __asm__(".section .gnu.json_object_get
+              |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x/src.c:4:9: error: expected string literal before ‘.’ token
+            4 |         .ascii "Please link against libjson-c instead of libjson"
+              |         ^
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x/src.c:5:14: warning: missing terminating " character
+            5 |         .text");
+              |              ^
+        /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x/src.c:5:14: error: missing terminating " character
+            5 |         .text");
+              |              ^~~
+        gmake[1]: *** [CMakeFiles/cmTC_8687b.dir/build.make:81: CMakeFiles/cmTC_8687b.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-fptD2x'
+        gmake: *** [Makefile:134: cmTC_8687b/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:379 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE_ATOMIC_BUILTINS"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-83BP6P"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-83BP6P"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE_ATOMIC_BUILTINS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-83BP6P'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_afada/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_afada.dir/build.make CMakeFiles/cmTC_afada.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-83BP6P'
+        Building C object CMakeFiles/cmTC_afada.dir/src.c.o
+        /usr/bin/cc -DHAVE_ATOMIC_BUILTINS -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_afada.dir/src.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-83BP6P/src.c
+        Linking C executable cmTC_afada
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_afada.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_afada.dir/src.c.o -o cmTC_afada  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-83BP6P'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:384 (check_c_source_compiles)"
+    checks:
+      - "Performing Test HAVE___THREAD"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-S5spY7"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-S5spY7"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "HAVE___THREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-S5spY7'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_701d2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_701d2.dir/build.make CMakeFiles/cmTC_701d2.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-S5spY7'
+        Building C object CMakeFiles/cmTC_701d2.dir/src.c.o
+        /usr/bin/cc -DHAVE___THREAD -D_GNU_SOURCE  -fPIE -o CMakeFiles/cmTC_701d2.dir/src.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-S5spY7/src.c
+        Linking C executable cmTC_701d2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_701d2.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_701d2.dir/src.c.o -o cmTC_701d2  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-S5spY7'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:464 (check_c_source_compiles)"
+    checks:
+      - "Performing Test REENTRANT_WORKS"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Vlf60O"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Vlf60O"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -ffunction-sections -fdata-sections -Werror -Wall -Wcast-qual -Wno-error=deprecated-declarations -Wextra -Wwrite-strings -Wno-unused-parameter -Wstrict-prototypes"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "REENTRANT_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Vlf60O'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_65fa0/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_65fa0.dir/build.make CMakeFiles/cmTC_65fa0.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Vlf60O'
+        Building C object CMakeFiles/cmTC_65fa0.dir/src.c.o
+        /usr/bin/cc -DREENTRANT_WORKS -D_GNU_SOURCE  -ffunction-sections -fdata-sections -Werror -Wall -Wcast-qual -Wno-error=deprecated-declarations -Wextra -Wwrite-strings -Wno-unused-parameter -Wstrict-prototypes  -fPIE -o CMakeFiles/cmTC_65fa0.dir/src.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Vlf60O/src.c
+        Linking C executable cmTC_65fa0
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_65fa0.dir/link.txt --verbose=1
+        /usr/bin/cc  -ffunction-sections -fdata-sections -Werror -Wall -Wcast-qual -Wno-error=deprecated-declarations -Wextra -Wwrite-strings -Wno-unused-parameter -Wstrict-prototypes  CMakeFiles/cmTC_65fa0.dir/src.c.o -o cmTC_65fa0  -lm
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-Vlf60O'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:483 (check_c_source_compiles)"
+    checks:
+      - "Performing Test BSYMBOLIC_WORKS"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iq7kEx"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iq7kEx"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -ffunction-sections -fdata-sections -Werror -Wall -Wcast-qual -Wno-error=deprecated-declarations -Wextra -Wwrite-strings -Wno-unused-parameter -Wstrict-prototypes"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "BSYMBOLIC_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iq7kEx'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_4f58d/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_4f58d.dir/build.make CMakeFiles/cmTC_4f58d.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iq7kEx'
+        Building C object CMakeFiles/cmTC_4f58d.dir/src.c.o
+        /usr/bin/cc -DBSYMBOLIC_WORKS -D_GNU_SOURCE  -ffunction-sections -fdata-sections -Werror -Wall -Wcast-qual -Wno-error=deprecated-declarations -Wextra -Wwrite-strings -Wno-unused-parameter -Wstrict-prototypes  -fPIE -o CMakeFiles/cmTC_4f58d.dir/src.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iq7kEx/src.c
+        Linking C executable cmTC_4f58d
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_4f58d.dir/link.txt --verbose=1
+        /usr/bin/cc  -ffunction-sections -fdata-sections -Werror -Wall -Wcast-qual -Wno-error=deprecated-declarations -Wextra -Wwrite-strings -Wno-unused-parameter -Wstrict-prototypes  CMakeFiles/cmTC_4f58d.dir/src.c.o -o cmTC_4f58d  -lm -Wl,-Bsymbolic-functions
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-iq7kEx'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "CMakeLists.txt:501 (check_c_source_compiles)"
+    checks:
+      - "Performing Test VERSION_SCRIPT_WORKS"
+    directories:
+      source: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-5YIjqf"
+      binary: "/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-5YIjqf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -ffunction-sections -fdata-sections -Werror -Wall -Wcast-qual -Wno-error=deprecated-declarations -Wextra -Wwrite-strings -Wno-unused-parameter -Wstrict-prototypes"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_POSITION_INDEPENDENT_CODE: "ON"
+    buildResult:
+      variable: "VERSION_SCRIPT_WORKS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-5YIjqf'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cd8b4/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cd8b4.dir/build.make CMakeFiles/cmTC_cd8b4.dir/build
+        gmake[1]: Entering directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-5YIjqf'
+        Building C object CMakeFiles/cmTC_cd8b4.dir/src.c.o
+        /usr/bin/cc -DVERSION_SCRIPT_WORKS -D_GNU_SOURCE  -ffunction-sections -fdata-sections -Werror -Wall -Wcast-qual -Wno-error=deprecated-declarations -Wextra -Wwrite-strings -Wno-unused-parameter -Wstrict-prototypes  -fPIE -o CMakeFiles/cmTC_cd8b4.dir/src.c.o -c /home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-5YIjqf/src.c
+        Linking C executable cmTC_cd8b4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cd8b4.dir/link.txt --verbose=1
+        /usr/bin/cc  -ffunction-sections -fdata-sections -Werror -Wall -Wcast-qual -Wno-error=deprecated-declarations -Wextra -Wwrite-strings -Wno-unused-parameter -Wstrict-prototypes  CMakeFiles/cmTC_cd8b4.dir/src.c.o -o cmTC_cd8b4  -lm -Wl,--version-script,/home/dev/feedback/uid82195/build-baseline/build/check-version-script.sym
+        gmake[1]: Leaving directory '/home/dev/feedback/uid82195/build-baseline/build/CMakeFiles/CMakeScratch/TryCompile-5YIjqf'
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindDoxygen.cmake:770 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/FindDoxygen.cmake:955 (_Doxygen_find_doxygen)"
+      - "doc/CMakeLists.txt:3 (find_package)"
+    mode: "program"
+    variable: "DOXYGEN_EXECUTABLE"
+    description: "Doxygen documentation generation tool (https://www.doxygen.nl)"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "doxygen"
+    candidate_directories:
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+      - "/Applications/Doxygen.app/Contents/Resources/"
+      - "/Applications/Doxygen.app/Contents/MacOS/"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/"
+    searched_directories:
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/doxygen"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/doxygen"
+      - "/home/dev/.local/bin/doxygen"
+      - "/usr/local/sbin/doxygen"
+      - "/usr/local/bin/doxygen"
+      - "/usr/sbin/doxygen"
+      - "/usr/bin/doxygen"
+      - "/sbin/doxygen"
+      - "/bin/doxygen"
+      - "/snap/bin/doxygen"
+      - "/usr/local/bin/doxygen"
+      - "/usr/local/sbin/doxygen"
+      - "/usr/local/doxygen"
+      - "/usr/bin/doxygen"
+      - "/usr/sbin/doxygen"
+      - "/usr/doxygen"
+      - "/bin/doxygen"
+      - "/sbin/doxygen"
+      - "/usr/X11R6/bin/doxygen"
+      - "/usr/X11R6/sbin/doxygen"
+      - "/usr/X11R6/doxygen"
+      - "/usr/pkg/bin/doxygen"
+      - "/usr/pkg/sbin/doxygen"
+      - "/usr/pkg/doxygen"
+      - "/opt/bin/doxygen"
+      - "/opt/sbin/doxygen"
+      - "/opt/doxygen"
+      - "/Applications/Doxygen.app/Contents/Resources/doxygen"
+      - "/Applications/Doxygen.app/Contents/MacOS/doxygen"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/doxygen"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/doxygen"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindDoxygen.cmake:858 (find_program)"
+      - "/usr/share/cmake-4.2/Modules/FindDoxygen.cmake:959 (_Doxygen_find_dot)"
+      - "doc/CMakeLists.txt:3 (find_package)"
+    mode: "program"
+    variable: "DOXYGEN_DOT_EXECUTABLE"
+    description: "Dot tool for use with Doxygen"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dot"
+    candidate_directories:
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/"
+      - "/home/dev/.local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/snap/bin/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+      - "/ATT/Graphviz/bin/"
+      - "C:/Program Files/ATT/Graphviz/bin/"
+      - "/Applications/Graphviz.app/Contents/MacOS/"
+      - "/Applications/Utilities/Graphviz.app/Contents/MacOS/"
+      - "/Applications/Doxygen.app/Contents/Resources/"
+      - "/Applications/Doxygen.app/Contents/MacOS/"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/"
+    searched_directories:
+      - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path/dot"
+      - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6/dot"
+      - "/home/dev/.local/bin/dot"
+      - "/usr/local/sbin/dot"
+      - "/usr/local/bin/dot"
+      - "/usr/sbin/dot"
+      - "/usr/bin/dot"
+      - "/sbin/dot"
+      - "/bin/dot"
+      - "/snap/bin/dot"
+      - "/usr/local/bin/dot"
+      - "/usr/local/sbin/dot"
+      - "/usr/local/dot"
+      - "/usr/bin/dot"
+      - "/usr/sbin/dot"
+      - "/usr/dot"
+      - "/bin/dot"
+      - "/sbin/dot"
+      - "/usr/X11R6/bin/dot"
+      - "/usr/X11R6/sbin/dot"
+      - "/usr/X11R6/dot"
+      - "/usr/pkg/bin/dot"
+      - "/usr/pkg/sbin/dot"
+      - "/usr/pkg/dot"
+      - "/opt/bin/dot"
+      - "/opt/sbin/dot"
+      - "/opt/dot"
+      - "/ATT/Graphviz/bin/dot"
+      - "C:/Program Files/ATT/Graphviz/bin/dot"
+      - "/Applications/Graphviz.app/Contents/MacOS/dot"
+      - "/Applications/Utilities/Graphviz.app/Contents/MacOS/dot"
+      - "/Applications/Doxygen.app/Contents/Resources/dot"
+      - "/Applications/Doxygen.app/Contents/MacOS/dot"
+      - "/Applications/Utilities/Doxygen.app/Contents/Resources/dot"
+      - "/Applications/Utilities/Doxygen.app/Contents/MacOS/dot"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.codex-relay-home-8ie134fg/.codex-cli/tmp/arg0-linux/codex-arg0p4CxF6"
+        - "/home/dev/.codex/packages/standalone/releases/0.167.2-x86_64-unknown-linux-musl/codex-path"
+        - "/home/dev/.local/bin"
+        - "/home/dev/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/snap/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+...

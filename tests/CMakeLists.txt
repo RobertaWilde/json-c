@@ -46,6 +46,14 @@ if (NOT WIN32 AND NOT APPLE)
     set(ALL_TEST_NAMES ${ALL_TEST_NAMES} test_tokener_oom)
 endif()
 
+# The concurrency regression test needs POSIX threads.
+set(JSON_C_TEST_PTHREAD_LIBS "")
+find_package(Threads QUIET)
+if (Threads_FOUND AND CMAKE_USE_PTHREADS_INIT)
+    set(ALL_TEST_NAMES ${ALL_TEST_NAMES} test_tokener_concurrency)
+    set(JSON_C_TEST_PTHREAD_LIBS Threads::Threads)
+endif()
+
 set(NOBUILD_TEST_NAMES "")
 if (UNIX)
   find_program(JSON_C_BASH_EXECUTABLE bash)
@@ -87,5 +95,8 @@ target_link_libraries(
   PRIVATE
     ${PROJECT_NAME}
   )
+if (TESTNAME STREQUAL "test_tokener_concurrency")
+    target_link_libraries(${TESTNAME} PRIVATE ${JSON_C_TEST_PTHREAD_LIBS})
+endif()
 
 endforeach(TESTNAME)

@@ -1,0 +1,1 @@
+/usr/bin/cc  -ffunction-sections -fdata-sections -Werror -Wall -Wcast-qual -Wno-error=deprecated-declarations -Wextra -Wwrite-strings -Wno-unused-parameter -Wstrict-prototypes -O3 -DNDEBUG -O2 -Wl,--dependency-file=CMakeFiles/test_parse.dir/link.d CMakeFiles/test_parse.dir/test_parse.c.o -o test_parse  -Wl,-rpath,/home/dev/feedback/uid82195/build-final ../libjson-c.so.5.5.0 -lm

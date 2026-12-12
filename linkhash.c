@@ -464,31 +464,46 @@ static unsigned long lh_char_hash(const void *k)
 #endif
 	static volatile RANDOM_SEED_TYPE random_seed = -1;
 
-	if (random_seed == -1)
-	{
-		RANDOM_SEED_TYPE seed;
-		/* we can't use -1 as it is the uninitialized sentinel */
-		while ((seed = json_c_get_random_seed()) == -1) {}
+	/* Select the available atomic primitive before any use of the macro. */
 #if SIZEOF_INT == 8 && defined __GCC_HAVE_SYNC_COMPARE_AND_SWAP_8
-#define USE_SYNC_COMPARE_AND_SWAP 1
+#define LH_USE_SYNC_CAS 1
 #endif
 #if SIZEOF_INT == 4 && defined __GCC_HAVE_SYNC_COMPARE_AND_SWAP_4
-#define USE_SYNC_COMPARE_AND_SWAP 1
+#define LH_USE_SYNC_CAS 1
 #endif
 #if SIZEOF_INT == 2 && defined __GCC_HAVE_SYNC_COMPARE_AND_SWAP_2
-#define USE_SYNC_COMPARE_AND_SWAP 1
+#define LH_USE_SYNC_CAS 1
 #endif
-#if defined USE_SYNC_COMPARE_AND_SWAP
+
+#if defined LH_USE_SYNC_CAS
+	/* Every access is atomic (including the initialization guard) so concurrent
+	 * first calls synchronize with the compare-and-swap that publishes a seed. */
+	RANDOM_SEED_TYPE current_seed = __sync_add_and_fetch(&random_seed, 0);
+#else
+	RANDOM_SEED_TYPE current_seed = random_seed;
+#endif
+
+	if (current_seed == -1)
+	{
+		RANDOM_SEED_TYPE seed;
+		/* we can't use -1 as it's the uninitialized sentinel */
+		while ((seed = json_c_get_random_seed()) == -1) {}
+#if defined LH_USE_SYNC_CAS
 		(void)__sync_val_compare_and_swap(&random_seed, -1, seed);
+		/* Another thread may have won the race; adopt the published winner. */
+		current_seed = __sync_add_and_fetch(&random_seed, 0);
 #elif defined _MSC_VER || defined __MINGW32__
 		InterlockedCompareExchange(&random_seed, seed, -1);
+		current_seed = random_seed;
 #else
 		//#warning "racy random seed initialization if used by multiple threads"
 		random_seed = seed; /* potentially racy */
+		current_seed = seed;
 #endif
 	}
 
-	return hashlittle((const char *)k, strlen((const char *)k), (uint32_t)random_seed);
+#undef LH_USE_SYNC_CAS
+	return hashlittle((const char *)k, strlen((const char *)k), (uint32_t)current_seed);
 }
 
 int lh_char_equal(const void *k1, const void *k2)

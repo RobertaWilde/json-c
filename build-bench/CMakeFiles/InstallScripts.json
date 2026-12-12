@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/dev/feedback/uid82195/build-bench/cmake_install.cmake",
+		"/home/dev/feedback/uid82195/build-bench/doc/cmake_install.cmake",
+		"/home/dev/feedback/uid82195/build-bench/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
